@@ -1,0 +1,21 @@
+--extra-index-url https://download.pytorch.org/whl/cu126
+torch
+torchvision
+torchaudio
+transformers
+datasets
+accelerate
+scikit-learn
+tqdm
+pandas
+numpy
+notebook
+matplotlib
+seaborn
+pyarrow
+huggingface-hub
+fsspec
+ipykernel
+sentencepiece
+fastapi
+uvicorn
